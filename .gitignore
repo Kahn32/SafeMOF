@@ -1,0 +1,16 @@
+# Ignore big datasets
+qmof_database/
+qmof_thermo_database/
+data/raw/
+data/processed/
+
+# Ignore models and logs (too big for standard git)
+results/
+
+# Ignore python env
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store
